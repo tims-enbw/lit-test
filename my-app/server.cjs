@@ -24,7 +24,7 @@ const React = require('react');
                 const [head, tail] = template.split('<!--app-->');
 
                 const AppModule = require('./dist/ssr/index.cjs');
-                const App = AppModule && AppModule.default ? AppModule.default : AppModule;
+                const App = AppModule?.default?.App ? AppModule.default.App : AppModule;
                 const appHtml = renderToString(React.createElement(App));
 
                 res.write(head);

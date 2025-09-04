@@ -9,8 +9,8 @@
     "ssr": "pnpm build && node server.cjs"
   },
   "dependencies": {
-    "component-library-react": "link:../component-library-react",
     "express": "^5.1.0",
+    "my-stencil": "link:../my-stencil",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
   },

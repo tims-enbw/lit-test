@@ -8,6 +8,12 @@ import { HTMLStencilElement, JSXBase } from "@stencil/core/internal";
 export namespace Components {
     interface MyComponent {
         /**
+          * Complex property
+         */
+        "complex": {
+    text: string;
+  };
+        /**
           * The first name
          */
         "first": string;
@@ -34,6 +40,12 @@ declare global {
 }
 declare namespace LocalJSX {
     interface MyComponent {
+        /**
+          * Complex property
+         */
+        "complex"?: {
+    text: string;
+  };
         /**
           * The first name
          */

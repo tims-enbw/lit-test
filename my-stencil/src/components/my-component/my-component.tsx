@@ -22,11 +22,18 @@ export class MyComponent {
    */
   @Prop() last: string;
 
+  /**
+   * Complex property
+   */
+  @Prop() complex: {
+    text: string;
+  };
+
   private getText(): string {
     return format(this.first, this.middle, this.last);
   }
 
   render() {
-    return <div>Hello, World! I'm {this.getText()}</div>;
+    return <div>Hello, World! I'm {this.getText()}; {this.complex.text || 'n/a'}</div>;
   }
 }

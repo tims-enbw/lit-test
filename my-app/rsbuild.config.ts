@@ -43,15 +43,15 @@ export default defineConfig({
               'default',
             ],
           },
-          // plugins: [new StencilSSRWebpackPlugin({
-          //   module: import('my-stencil'),
-          //   from: 'my-stencil',
-          //   hydrateModule: import('my-stencil/hydrate'),
-          //   serializeShadowRoot: {
-          //     // 'scoped': ['my-counter'],
-          //     default: 'declarative-shadow-dom',
-          //   },
-          // })]
+          plugins: [new StencilSSRWebpackPlugin({
+            module: import('my-stencil'),
+            from: 'my-stencil',
+            hydrateModule: import('my-stencil/hydrate'),
+            serializeShadowRoot: {
+              // 'scoped': ['my-counter'],
+              default: 'declarative-shadow-dom',
+            },
+          })]
         },
       },
       source: {

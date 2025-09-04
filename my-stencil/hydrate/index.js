@@ -3088,11 +3088,15 @@ class MyComponent {
      * The last name
      */
     last;
+    /**
+     * Complex property
+     */
+    complex;
     getText() {
         return format(this.first, this.middle, this.last);
     }
     render() {
-        return hAsync("div", { key: '70654fc83039b5f659efe99cc990e9b86d20dbe0' }, "Hello, World! I'm ", this.getText());
+        return hAsync("div", { key: '746dff5ccc0239211ee33a564c69fd66e3133867' }, "Hello, World! I'm ", this.getText(), "; ", this.complex.text || 'n/a');
     }
     static get style() { return myComponentCss; }
     static get cmpMeta() { return {
@@ -3101,7 +3105,8 @@ class MyComponent {
         "$members$": {
             "first": [1],
             "middle": [1],
-            "last": [1]
+            "last": [1],
+            "complex": [16]
         },
         "$listeners$": undefined,
         "$lazyBundleId$": "-",
