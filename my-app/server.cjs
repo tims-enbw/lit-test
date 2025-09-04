@@ -25,9 +25,10 @@ const React = require('react');
 
                 const AppModule = require('./dist/ssr/index.cjs');
                 const App = AppModule && AppModule.default ? AppModule.default : AppModule;
+                const appHtml = renderToString(React.createElement(App));
 
                 res.write(head);
-                res.write(renderToString(React.createElement(App)));
+                res.write(appHtml);
                 res.write(tail);
                 res.end();
             } catch (err) {

@@ -1,5 +1,6 @@
 import { defineConfig } from '@rsbuild/core';
 import { pluginReact } from '@rsbuild/plugin-react';
+import { StencilSSRWebpackPlugin } from '@stencil/ssr/webpack';
 
 export default defineConfig({
   environments: {
@@ -34,6 +35,23 @@ export default defineConfig({
           output: {
             filename: '[name].cjs',
           },
+          resolve: {
+            conditionNames: [
+              'node',
+              'import',
+              'require',
+              'default',
+            ],
+          },
+          // plugins: [new StencilSSRWebpackPlugin({
+          //   module: import('my-stencil'),
+          //   from: 'my-stencil',
+          //   hydrateModule: import('my-stencil/hydrate'),
+          //   serializeShadowRoot: {
+          //     // 'scoped': ['my-counter'],
+          //     default: 'declarative-shadow-dom',
+          //   },
+          // })]
         },
       },
       source: {
