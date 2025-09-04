@@ -1,0 +1,25 @@
+{
+  "name": "my-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rsbuild build",
+    "csr": "rsbuild dev --open",
+    "ssr": "pnpm build && node server.cjs"
+  },
+  "dependencies": {
+    "@lit-labs/ssr-react": "^0.3.3",
+    "express": "^5.1.0",
+    "my-components": "link:../my-components",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "^1.5.0",
+    "@rsbuild/plugin-react": "^1.4.0",
+    "@types/react": "^19.1.11",
+    "@types/react-dom": "^19.1.7",
+    "typescript": "^5.9.2"
+  }
+}

@@ -1,0 +1,13 @@
+- use pnpm as package manager
+- build components:
+  - `cd my-components`
+  - `pnpm i`
+  - `pnpm build`
+- test app with ssr
+  - `cd my-app`
+  - `pnpm i`
+  - `pnpm ssr` --> runs into "HTMLElement is not defined" issue
+- test app with csr
+  - `cd my-app`
+  - `pnpm i`
+  - `pnpm csr`
